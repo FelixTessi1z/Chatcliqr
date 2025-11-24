@@ -1,0 +1,2 @@
+/* if you use tailwind, include these few local classes */
+.bg-primary { background: linear-gradient(135deg,#6366F1,#06B6D4); }
